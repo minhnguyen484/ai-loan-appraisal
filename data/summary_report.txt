@@ -1,0 +1,10 @@
+Synthetic AI Loan Project - Summary
+===============================
+
+n_records: 10000
+n_decline: 4276
+n_fraud_flags: 120
+decline_rate: 0.4276
+fraud_rate: 0.012
+
+Model AUC: 0.9712

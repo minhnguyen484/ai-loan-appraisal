@@ -1,0 +1,14 @@
+fastapi
+uvicorn[standard]
+pydantic
+numpy
+pandas
+scikit-learn
+joblib
+python-multipart
+aiofiles
+python-dotenv
+pillow
+pytesseract
+opencv-python-headless
+reportlab
